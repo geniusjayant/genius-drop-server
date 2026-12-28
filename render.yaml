@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: genius-drop-signaling
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: ""
+    startCommand: node signaling.js
+    healthCheckPath: /health
+    autoDeploy: true

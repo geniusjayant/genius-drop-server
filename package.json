@@ -1,0 +1,13 @@
+{
+  "name": "genius-drop-signaling",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free zero-dependency WebSocket signaling server for Genius Drop Public Mode (WebRTC + STUN).",
+  "main": "signaling.js",
+  "scripts": {
+    "start": "node signaling.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
